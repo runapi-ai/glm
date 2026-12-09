@@ -87,7 +87,7 @@ Get a RunAPI API Key at <https://runapi.ai/api_keys>.
 
 | Model ID | Notes |
 |---|---|
-| `glm-5.3` | Latest text workloads through Chat Completions |
+| `glm-5.3` | Latest text workloads through Chat Completions, Responses, and Messages (no Gemini contents) |
 | `glm-5.3-flash` | Text-only Chat Completions, Responses, Anthropic Messages, and Gemini contents; image, video, and file input and hosted tools are rejected |
 | `glm-5.2` | Cross-protocol flagship text workloads |
 | `glm-5.1` | Latest GLM chat workloads |
@@ -102,8 +102,8 @@ Get a RunAPI API Key at <https://runapi.ai/api_keys>.
 
 | Capability | Current behavior |
 |---|---|
-| Text history, sync, streaming | Supported through OpenAI-compatible Chat Completions |
-| OpenAI Responses, Anthropic Messages, Gemini contents | Not supported for `glm-5.3` |
+| Text history, sync, streaming | Supported through OpenAI Chat Completions, OpenAI Responses, and Anthropic Messages |
+| Gemini contents | Not supported for `glm-5.3` |
 | Tools, reasoning controls, structured output, multimodal input | Not declared pending model-specific evidence |
 | Usage | Returned input, output, and cache token details are preserved and never inferred |
 
@@ -136,9 +136,10 @@ execution remains subject to published readiness.
   commits or shell history.
 - Stream long responses (`stream: true`) so the agent can release the
   terminal/IO loop early.
-- Keep `glm-5.3` requests on OpenAI-compatible Chat Completions with text
-  history. Use an advanced feature or another protocol only when the
-  model-specific capability table marks it ready.
+- Keep `glm-5.3` requests to text history on OpenAI Chat Completions, OpenAI
+  Responses, or Anthropic Messages (`glm-5.3` does not support Gemini
+  `contents`). Use an advanced feature only when the model-specific capability
+  table marks it ready.
 - Treat cache and reasoning Usage as response facts. Never infer missing token
   details or assume a cache discount.
 - For pricing, rate-limit, and commercial-usage answers, link to

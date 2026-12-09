@@ -1,5 +1,11 @@
 # Changelog
 
+## [v0.3.5](https://github.com/runapi-ai/glm/releases/tag/v0.3.5) - 2026-12-09
+
+### Fixed
+- Document that glm-5.3 supports OpenAI Chat Completions, OpenAI Responses, and Anthropic Messages while excluding Gemini contents.
+
+
 ## [v0.3.4](https://github.com/runapi-ai/glm/releases/tag/v0.3.4) - 2026-10-15
 
 ### Added
