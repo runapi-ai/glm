@@ -1,5 +1,11 @@
 # Changelog
 
+## [v0.3.6](https://github.com/runapi-ai/glm/releases/tag/v0.3.6) - 2026-12-22
+
+### Added
+- Add GLM-5.4 text model discovery with Chat Completions and basic text compatibility protocols.
+
+
 ## [v0.3.5](https://github.com/runapi-ai/glm/releases/tag/v0.3.5) - 2026-12-09
 
 ### Fixed

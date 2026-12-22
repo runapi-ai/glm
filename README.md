@@ -60,7 +60,7 @@ client = OpenAI(
 )
 
 response = client.chat.completions.create(
-    model="glm-5.3",
+    model="glm-5.4",
     messages=[{"role": "user", "content": "Hello, GLM!"}],
 )
 print(response.choices[0].message.content)
@@ -87,6 +87,7 @@ Get a RunAPI API Key at <https://runapi.ai/api_keys>.
 
 | Model ID | Notes |
 |---|---|
+| `glm-5.4` | — |
 | `glm-5.3` | Latest text workloads through Chat Completions, Responses, and Messages (no Gemini contents) |
 | `glm-5.3-flash` | Text-only Chat Completions, Responses, Anthropic Messages, and Gemini contents; image, video, and file input and hosted tools are rejected |
 | `glm-5.2` | Cross-protocol flagship text workloads |
@@ -148,3 +149,9 @@ execution remains subject to published readiness.
 ## License
 
 Licensed under the Apache License, Version 2.0.
+
+## glm-5.4
+
+Use `glm-5.4` for text Chat Completions, streaming, reasoning, function tools and structured output. Responses, Anthropic Messages and Gemini contents use basic text compatibility bridges; images and hosted tools are unavailable on this model. Read the current capability contract before moving protocol-specific controls between clients.
+
+[Pricing](https://runapi.ai/models/glm/5.4)
